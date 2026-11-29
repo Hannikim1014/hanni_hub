@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hanni — 만하임에서 쓰고 만드는 것들</title>
+<meta name="description" content="만하임에 사는 하니의 블로그, Little Moments Studio 책, 작은 앱. Blog, Bücher und kleine Apps von Hanni aus Mannheim.">
+<meta property="og:title" content="Hanni">
+<meta property="og:description" content="블로그 · 책 · 작은 앱 — 만하임에서">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hanni.hannis-deutschland.de/">
+<link rel="canonical" href="https://hanni.hannis-deutschland.de/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F1EEE0'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%233F6B3A' font-family='Georgia,serif' font-weight='700'%3Eh%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Playfair";src:url(fonts/playfair-display-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Cormorant";src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Cormorant";src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2");font-weight:500;font-style:italic;font-display:swap}
+:root{--paper:#F1EEE0;--ink:#23281F;--soft:#5E6356;--green:#3F6B3A;--persimmon:#D65C2E;--line:#CFCDB8}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","Segoe UI",sans-serif;font-size:16px;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-color:var(--green)}
+.wrap{max-width:620px;margin:0 auto;padding:44px 22px 56px}
+.serif{font-family:"Playfair",Georgia,serif}
+.it{font-family:"Cormorant",Georgia,serif;font-style:italic}
+
+.top{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;color:var(--soft)}
+.lang a{cursor:pointer;text-decoration:none;margin-left:10px}
+.lang a[aria-current="true"]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--green)}
+
+.hero{position:relative;margin:48px 0 8px}
+.hero h1{font-family:"Playfair",Georgia,serif;font-weight:700;font-size:64px;line-height:1;margin:0;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--green)}
+.intro{margin:22px 0 0;max-width:470px;font-size:16.5px}
+.intro p{margin:0 0 10px}
+.where{font-family:"Cormorant",Georgia,serif;font-style:italic;font-size:19px;color:var(--soft);margin-top:4px}
+
+.rule{border:0;border-top:1px solid var(--green);width:72px;margin:42px 0 0}
+
+.sec{margin-top:40px}
+.sec h2{display:flex;gap:12px;align-items:baseline;margin:0 0 14px;font-size:15px;font-weight:600;letter-spacing:.02em}
+.sec h2 .n{font-family:"Cormorant",Georgia,serif;font-style:italic;font-weight:500;font-size:22px;color:var(--green)}
+
+.blogline{display:block;text-decoration:none;border-bottom:1px solid var(--line);padding:0 0 14px}
+.blogline b{font-size:20px;font-weight:700;display:block}
+.blogline span{color:var(--soft)}
+.blogline .arrow{float:right;font-family:"Cormorant",Georgia,serif;font-size:24px;line-height:1;color:var(--persimmon);transition:transform .2s}
+.blogline:hover .arrow{transform:translateX(4px)}
+
+.shelf{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.book{text-decoration:none;display:block}
+.book img{display:block;height:210px;width:auto;max-width:100%;object-fit:contain;object-position:left bottom;outline:1px solid rgba(35,40,31,.08);box-shadow:2px 3px 0 var(--line),6px 10px 24px rgba(35,40,31,.10);transition:transform .25s}
+.book:hover img{transform:rotate(-1deg) translateY(-3px)}
+.book .cap{margin-top:12px;font-size:14.5px;line-height:1.5}
+.book .cap i{font-family:"Cormorant",Georgia,serif;font-size:17px;display:block;color:var(--soft)}
+.book .buy{font-size:13px;color:var(--green)}
+.next{margin-top:18px;font-size:14.5px;color:var(--soft)}
+.next b{font-family:"Playfair",Georgia,serif;color:var(--ink);font-weight:700}
+
+.apps{list-style:none;padding:0;margin:0}
+.apps li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.apps li:first-child{border-top:1px solid var(--line)}
+.apps .s{font-size:13px;color:var(--soft);white-space:nowrap}
+
+.say{font-size:15.5px}
+.say a{margin-right:16px}
+
+.aff{font-size:12.5px;color:var(--soft);margin-top:12px}
+footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--soft);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+footer a{margin-right:14px}
+
+@media(max-width:480px){.book img{height:190px}.hero h1{font-size:52px}.shelf{gap:16px}}
+[data-lang="de"] .ko,[data-lang="ko"] .de{display:none}
+</style>
+</head>
+<body data-lang="ko">
+<div class="wrap">
+
+<div class="top">
+  <span class="it" style="font-size:16px">Mannheim</span>
+  <span class="lang" role="group" aria-label="Sprache / 언어"><a data-set-lang="ko" aria-current="true">한국어</a><a data-set-lang="de" aria-current="false">Deutsch</a></span>
+</div>
+
+<header class="hero">
+  <h1 class="serif">Hanni<em>.</em></h1>
+  <div class="where"><span class="ko">독일 10년 차, 초보 엄마</span><span class="de">seit 2016 in Deutschland, frisch Mama</span></div>
+  <div class="intro">
+    <p class="ko">2016년에 독일에 왔고, 지금은 만하임에서 독일인 남편이랑 아기를 키워요. 낮에는 데이터 일을 하고, 아기가 자면 이것저것 써요.</p>
+    <p class="ko">처음 왔을 때 몰라서 헤맸던 것들은 블로그에, 남기고 싶은 순간은 책으로, 필요한데 없던 건 앱으로 만들고 있어요.</p>
+    <p class="de">2016 bin ich aus Korea nach Deutschland gekommen. Heute lebe ich mit meinem Mann und unserem Baby in Mannheim, arbeite tagsüber mit Daten – und schreibe, wenn das Baby schläft.</p>
+    <p class="de">Was ich am Anfang nicht wusste, steht in meinem Blog. Was ich festhalten möchte, wird zu Büchern. Und was mir fehlte, baue ich als kleine App.</p>
+  </div>
+</header>
+
+<hr class="rule">
+
+<section class="sec" aria-labelledby="s1">
+  <h2 id="s1"><span class="n" style="color:var(--persimmon)">i.</span><span class="ko">블로그</span><span class="de">Blog</span></h2>
+  <a class="blogline" href="https://www.hannis-deutschland.de/">
+    <span class="arrow" aria-hidden="true">→</span>
+    <b><svg width="22" height="22" viewBox="0 0 100 100" aria-hidden="true" style="vertical-align:-3px;margin-right:8px"><rect x="6" y="54" width="38" height="38" fill="#D65C2E"/><path d="M88 16 C86 40 72 48 48 52" fill="none" stroke="#23281F" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/><circle cx="90" cy="10" r="5" fill="none" stroke="#23281F" stroke-width="3"/></svg>하니의 독일살이</b>
+    <span class="ko">안멜둥, 킨더겔트, 소아과 예약 같은 것들. 한국어로 써요.</span>
+    <span class="de">Ankommen, Behörden, Familie – für Koreanerinnen und Koreaner in Deutschland (auf Koreanisch).</span>
+  </a>
+</section>
+
+<section class="sec" aria-labelledby="s2">
+  <h2 id="s2"><span class="n">ii.</span><span class="ko">책 — Little Moments Studio</span><span class="de">Bücher — Little Moments Studio</span></h2>
+  <div class="shelf">
+    <a class="book" href="#" data-k="book1">
+      <img src="img/book1.webp" width="420" height="542" alt="Cover: Die ersten neun Monate" loading="lazy">
+      <div class="cap"><i>Die ersten neun Monate</i><span class="ko">임신 40주를 적어 두는 저널</span><span class="de">Mein persönliches Schwangerschaftstagebuch</span><br><span class="buy">Amazon.de →</span></div>
+    </a>
+    <a class="book" href="#" data-k="book2">
+      <img src="img/book2.webp" width="365" height="555" alt="Cover: Die ersten 1000 Tage" loading="lazy">
+      <div class="cap"><i>Die ersten 1000 Tage</i><span class="ko">아기 첫 3년 기록 앨범</span><span class="de">Ein Erinnerungsbuch für die ersten drei Jahre</span><br><span class="buy">Amazon.de →</span></div>
+    </a>
+  </div>
+  <p class="next"><span class="ko">다음 책: </span><span class="de">Als Nächstes: </span><b>Mein Kind in Gottes Hand</b> <span class="ko">— 부모가 쓰고 아이에게 물려주는 기도 노트. 2027년에 나와요.</span><span class="de">— ein Gebetstagebuch zum Weitergeben, 2027.</span></p>
+  <p class="aff" data-k="affnote" hidden><span class="ko">책 링크는 Amazon 제휴 링크라 소액의 수수료를 받을 수 있어요. 가격은 똑같아요.</span><span class="de">*Als Amazon-Partnerin verdiene ich an qualifizierten Verkäufen. Für dich ändert sich der Preis nicht.</span></p>
+</section>
+
+<section class="sec" aria-labelledby="s3">
+  <h2 id="s3"><span class="n">iii.</span><span class="ko">작은 앱</span><span class="de">Kleine Apps</span></h2>
+  <ul class="apps">
+    <li><span><b>쑥쑥가든</b> <span class="ko">— 식물을 키우면서 작은 목표 지키기</span><span class="de">— kleine Ziele, eine Pflanze wächst mit</span></span><span class="s"><span class="ko">곧 Google Play</span><span class="de">bald bei Google Play</span></span></li>
+    <li><span><b>쿨쿨덴</b> <span class="ko">— 폰 덜 보기 챌린지</span><span class="de">— weniger aufs Handy schauen</span></span><span class="s"><span class="ko">만드는 중</span><span class="de">in Arbeit</span></span></li>
+  </ul>
+</section>
+
+<section class="sec" aria-labelledby="s4">
+  <h2 id="s4"><span class="n">iv.</span><span class="ko">인사하기</span><span class="de">Hallo sagen</span></h2>
+  <p class="say">
+    <a href="https://www.instagram.com/littlemomentsstudio_de/">Instagram</a>
+    <a href="mailto:littlemomentsstudio@gmail.com"><span class="ko">메일 보내기</span><span class="de">E-Mail</span></a>
+  </p>
+</section>
+
+<footer>
+  <span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span>
+  <span>© <span id="y">2026</span> Hanni</span>
+</footer>
+</div>
+
+<script>
+/* ===== 하니가 바꿀 곳은 여기만 =====
+   book1/book2: Amazon.de 상품 주소(…/dp/ASIN)로 바꾸기. 지금은 검색 주소.
+   amazonTag: Amazon PartnerNet 태그(예: "hanni-21"). 없으면 "" 그대로 → 제휴 안내 문구도 숨김. */
+var HUB = {
+  amazonTag: "",
+  links: {
+    book1: "https://www.amazon.de/s?k=Die+ersten+neun+Monate+Little+Moments+Studio",
+    book2: "https://www.amazon.de/s?k=Die+ersten+1000+Tage+Little+Moments+Studio"
+  }
+};
+(function(){
+  function withTag(u){
+    if(!HUB.amazonTag||u.indexOf("amazon.")<0)return u;
+    return u+(u.indexOf("?")<0?"?":"&")+"tag="+encodeURIComponent(HUB.amazonTag);
+  }
+  Object.keys(HUB.links).forEach(function(k){
+    var a=document.querySelector('[data-k="'+k+'"]');
+    if(a){a.href=withTag(HUB.links[k]);a.rel="noopener"+(HUB.amazonTag?" sponsored":"");a.target="_blank"}
+  });
+  if(HUB.amazonTag){var n=document.querySelector('[data-k="affnote"]');if(n)n.hidden=false}
+  document.querySelectorAll('a[href^="http"]').forEach(function(a){if(!a.target){a.target="_blank";a.rel=(a.rel?a.rel+" ":"")+"noopener"}});
+  function setLang(l){
+    document.body.dataset.lang=l;document.documentElement.lang=l;
+    document.querySelectorAll("[data-set-lang]").forEach(function(b){b.setAttribute("aria-current",String(b.dataset.setLang===l))});
+    try{localStorage.setItem("hub-lang",l)}catch(e){}
+  }
+  document.querySelectorAll("[data-set-lang]").forEach(function(b){b.setAttribute("href","#");b.addEventListener("click",function(e){e.preventDefault();setLang(b.dataset.setLang)})});
+  var saved=null;try{saved=localStorage.getItem("hub-lang")}catch(e){}
+  setLang(saved||((navigator.language||"").slice(0,2)==="de"?"de":"ko"));
+  document.getElementById("y").textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
